@@ -1,15 +1,15 @@
 {
-    "target": "mobile",
-    "versionName": "1.0.28",
-    "versionCode": 10028,
-    "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.0.28/finora-mobile-1.0.28.apk",
-    "apkSize": 10389595,
-    "sha256": "68b1dc765b88979b5d345e16996beca2cef01089844769a6196ba258a04a2008",
-    "releaseNotes": [
-        "Perbaikan modal langganan Finora POS UMKM (penghapusan duplikasi, teks produksi profesional, dan pengaman mode demo).",
-        "Penambahan opsi Coba Demo 24 Jam serta sinkronisasi stabilitas aplikasi Mobile V2."
-    ],
-    "minimumSupportedVersionCode": 10000,
-    "mandatoryUpdate": false,
-    "publishedAt": "2026-11-28T13:45:00.000Z"
+  "target": "mobile",
+  "versionName": "1.0.30",
+  "versionCode": 10030,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.0.30/finora-mobile-1.0.30.apk",
+  "apkSize": 10407858,
+  "sha256": "05b52c326de59deaa0e24839e20b52a8f548e3ec1bcf902ebd8a14fa7fc7ca83",
+  "releaseNotes": [
+    "Pembaruan FINORA Mobile v1.0.30.",
+    "Perbaikan stabilitas, pembaruan fitur, dan peningkatan performa aplikasi."
+  ],
+  "minimumSupportedVersionCode": 10000,
+  "mandatoryUpdate": false,
+  "publishedAt": "2026-12-01T09:14:24.966Z"
 }
