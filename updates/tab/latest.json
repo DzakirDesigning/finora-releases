@@ -1,15 +1,15 @@
 {
-    "target": "tab",
-    "versionName": "1.0.26",
-    "versionCode": 10026,
-    "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/tab-v1.0.26/finora-tab-1.0.26.apk",
-    "apkSize": 10389606,
-    "sha256": "9f1d1c488baa862205241b96cac4566f95e00b4256cb577f44cc20898920c8a1",
-    "releaseNotes": [
-        "Perbaikan modal langganan Finora POS UMKM (penghapusan duplikasi, teks produksi profesional, dan pengaman mode demo).",
-        "Header Opsi 2 Tab V2 dengan logo FINORA 1 baris, sidebar rail rata tengah vertikal dengan ikon seragam, dan kotak gambar katalog kasir 4:3 yang rapi."
-    ],
-    "minimumSupportedVersionCode": 10000,
-    "mandatoryUpdate": false,
-    "publishedAt": "2026-11-28T13:45:00.000Z"
+  "target": "tab",
+  "versionName": "1.0.28",
+  "versionCode": 10028,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/tab-v1.0.28/finora-tab-1.0.28.apk",
+  "apkSize": 10407835,
+  "sha256": "3c8f0e9ff4bcdb60f0036bd931b883c2e86832a106d3abb5e776e8b43660806e",
+  "releaseNotes": [
+    "Pembaruan FINORA Tab v1.0.28.",
+    "Perbaikan tata letak Split Bill & stabilitas operasional tablet."
+  ],
+  "minimumSupportedVersionCode": 10000,
+  "mandatoryUpdate": false,
+  "publishedAt": "2026-12-01T09:14:41.562Z"
 }
