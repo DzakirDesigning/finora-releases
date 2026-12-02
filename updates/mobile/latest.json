@@ -1,14 +1,15 @@
 {
   "target": "mobile",
-  "versionName": "1.1.0",
-  "versionCode": 10031,
-  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.1.0/finora-mobile-1.1.0.apk",
-  "apkSize": 10433788,
-  "sha256": "26b085c3c46ce663eaa6a27f8d27d1e643bc8853b4d6dd7ca2f3ac701ed50155",
+  "versionName": "1.1.1",
+  "versionCode": 10032,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.1.1/finora-mobile-1.1.1.apk",
+  "apkSize": 10437955,
+  "sha256": "23cd9065d8eb5f6d3dbf5d0dddd37e9000cb2d3469c3839495e570fc097d5ca4",
   "releaseNotes": [
-    "Rilis v1.1.0: Fitur Kasbon (Bon Pelanggan & Kasbon Karyawan), input Bon Lama, laporan arus kas akurat, dan perbaikan UI Mobile/Tablet."
+    "Pembaruan FINORA Mobile v1.1.1.",
+    "Perbaikan stabilitas, pembaruan fitur, dan peningkatan performa aplikasi."
   ],
   "minimumSupportedVersionCode": 10000,
   "mandatoryUpdate": false,
-  "publishedAt": "2026-12-02T15:03:35.748Z"
+  "publishedAt": "2026-12-02T23:06:20.379Z"
 }
