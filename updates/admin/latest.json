@@ -1,14 +1,14 @@
 {
   "target": "admin",
-  "versionName": "1.0.5",
-  "versionCode": 10005,
-  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/admin-v1.0.5/finora-admin-1.0.5.apk",
-  "apkSize": 10434165,
-  "sha256": "b72e5ced89b81466b929660b9bad55f2a0f4fcbc54a819465d72384c9960e471",
+  "versionName": "1.0.6",
+  "versionCode": 10006,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/admin-v1.0.6/finora-admin-1.0.6.apk",
+  "apkSize": 10435443,
+  "sha256": "dbf3b6c453a480455b859d23ae424321b301647983dca102e825e72a2b1bebb6",
   "releaseNotes": [
-    "Perbaikan filter pills anti-gepeng tanpa scrollbar dan aksen warna pastel lembut pada 4 kartu KPI Beranda FINORA Admin v1.0.5."
+    "Penambahan grafik mini inline SVG berbasis data asli pada 4 kartu KPI Beranda FINORA Admin v1.0.6."
   ],
   "minimumSupportedVersionCode": 10000,
   "mandatoryUpdate": false,
-  "publishedAt": "2026-12-02T15:38:09.888Z"
+  "publishedAt": "2026-12-02T22:46:51.153Z"
 }
