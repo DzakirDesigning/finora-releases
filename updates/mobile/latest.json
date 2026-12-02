@@ -1,15 +1,15 @@
 {
   "target": "mobile",
-  "versionName": "1.1.2",
-  "versionCode": 10033,
-  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.1.2/finora-mobile-1.1.2.apk",
-  "apkSize": 10440486,
-  "sha256": "3ba90e48a9a1572f59c243b7ac756921102abf66f535d1cbb4ef54ca3721c4dc",
+  "versionName": "1.1.3",
+  "versionCode": 10034,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.1.3/finora-mobile-1.1.3.apk",
+  "apkSize": 10440496,
+  "sha256": "99a63e4555eddf0abdb7a2a15be413d611248d3d800052e2845cd335d734a9ab",
   "releaseNotes": [
-    "Pembaruan FINORA Mobile v1.1.2.",
+    "Pembaruan FINORA Mobile v1.1.3.",
     "Perbaikan stabilitas, pembaruan fitur, dan peningkatan performa aplikasi."
   ],
   "minimumSupportedVersionCode": 10000,
   "mandatoryUpdate": false,
-  "publishedAt": "2026-12-02T23:19:51.183Z"
+  "publishedAt": "2026-12-02T23:33:14.087Z"
 }
