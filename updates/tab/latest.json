@@ -1,15 +1,15 @@
 {
   "target": "tab",
-  "versionName": "1.1.2",
-  "versionCode": 10031,
-  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/tab-v1.1.2/finora-tab-1.1.2.apk",
-  "apkSize": 10440499,
-  "sha256": "85520eacb15a7a58b82905e012f471199c8da3f161ea000e23de30aa25e52507",
+  "versionName": "1.1.3",
+  "versionCode": 10032,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/tab-v1.1.3/finora-tab-1.1.3.apk",
+  "apkSize": 10440511,
+  "sha256": "53b06973124f2b3ea3ab5bae1a6f33e7073305686e3726afd6ee858d2fce86cb",
   "releaseNotes": [
-    "Pembaruan FINORA Tab v1.1.2.",
+    "Pembaruan FINORA Tab v1.1.3.",
     "Perbaikan tata letak Split Bill & stabilitas operasional tablet."
   ],
   "minimumSupportedVersionCode": 10000,
   "mandatoryUpdate": false,
-  "publishedAt": "2026-12-02T23:20:07.947Z"
+  "publishedAt": "2026-12-02T23:33:33.407Z"
 }
