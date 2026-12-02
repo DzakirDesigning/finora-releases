@@ -1,14 +1,15 @@
 {
   "target": "tab",
-  "versionName": "1.1.0",
-  "versionCode": 10029,
-  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/tab-v1.1.0/finora-tab-1.1.0.apk",
-  "apkSize": 10433781,
-  "sha256": "b64ad26e9f9fd0f5a1901faec505650b0cd33f9c923867fbc8fcf7f70594e959",
+  "versionName": "1.1.1",
+  "versionCode": 10030,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/tab-v1.1.1/finora-tab-1.1.1.apk",
+  "apkSize": 10437971,
+  "sha256": "b7ba50682c8e7c8ff93d6b834479222574e359f3f6274b84126663de2bb7e729",
   "releaseNotes": [
-    "Rilis v1.1.0: Fitur Kasbon (Bon Pelanggan & Kasbon Karyawan), input Bon Lama, laporan arus kas akurat, dan perbaikan UI Mobile/Tablet."
+    "Pembaruan FINORA Tab v1.1.1.",
+    "Perbaikan tata letak Split Bill & stabilitas operasional tablet."
   ],
   "minimumSupportedVersionCode": 10000,
   "mandatoryUpdate": false,
-  "publishedAt": "2026-12-02T15:04:20.477Z"
+  "publishedAt": "2026-12-02T23:06:35.141Z"
 }
