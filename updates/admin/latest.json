@@ -1,15 +1,14 @@
 {
   "target": "admin",
-  "versionName": "1.0.3",
-  "versionCode": 10003,
-  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/admin-v1.0.3/finora-admin-1.0.3.apk",
-  "apkSize": 10414010,
-  "sha256": "f97f232724eca6a338edc315ef80a23b4f91ebea12c941bcf38e50318fcdf8e6",
+  "versionName": "1.0.4",
+  "versionCode": 10004,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/admin-v1.0.4/finora-admin-1.0.4.apk",
+  "apkSize": 10433889,
+  "sha256": "428d5a683d2e5a13b7f1189306079b6d021436dd366f427a6f3ad00cebb76d31",
   "releaseNotes": [
-    "Pembaruan FINORA Admin v1.0.3.",
-    "Penambahan In-App Updater, perbaikan UI mobile, serta peningkatan stabilitas panel Superadmin."
+    "Poles menyeluruh UI dan UX FINORA Admin v1.0.4: konsistensi design system FINORA, simetri layout Android, safe-area padding, grid statistik dan aksi simetris, serta modal/form presisi."
   ],
   "minimumSupportedVersionCode": 10000,
   "mandatoryUpdate": false,
-  "publishedAt": "2026-12-01T22:44:39.808Z"
+  "publishedAt": "2026-12-02T15:25:51.927Z"
 }
