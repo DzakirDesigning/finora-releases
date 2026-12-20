@@ -1,14 +1,14 @@
 {
   "target": "tab",
-  "versionName": "1.1.5",
-  "versionCode": 10034,
-  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/tab-v1.1.5/finora-tab-1.1.5.apk",
-  "apkSize": 9026753,
-  "sha256": "f9449b1b179aa1f7c0c1c3ae06bdc4f5c5a0ff69eec56bcec7e27c4a2e902f9b",
+  "versionName": "1.1.6",
+  "versionCode": 10035,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/tab-v1.1.6/finora-tab-1.1.6.apk",
+  "apkSize": 9027170,
+  "sha256": "f9de6896791f8a1e469c05477983f5d5f7068ababe38c3bbab91767fbc1f4c07",
   "releaseNotes": [
-    "Rebranding bisnis.mudah by Finora Apps, ikon & splash baru, serta penyempurnaan stabilitas web & kasir."
+    "Perbaikan ukuran logo bisnis.mudah di desktop & mobile, perataan vertikal header, serta nama toko demo Kedai bisnis.mudah (Demo)."
   ],
   "minimumSupportedVersionCode": 10000,
   "mandatoryUpdate": false,
-  "publishedAt": "2026-12-20T15:47:57.379Z"
+  "publishedAt": "2026-12-20T16:13:41.550Z"
 }
