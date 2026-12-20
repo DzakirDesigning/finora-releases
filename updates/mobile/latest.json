@@ -1,14 +1,14 @@
 {
   "target": "mobile",
-  "versionName": "1.1.5",
-  "versionCode": 10036,
-  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.1.5/finora-mobile-1.1.5.apk",
-  "apkSize": 9026770,
-  "sha256": "c0d6393aaf4039f04cedf547e721d01cd295c8e841188c931e415ebba460b4b6",
+  "versionName": "1.1.6",
+  "versionCode": 10037,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.1.6/finora-mobile-1.1.6.apk",
+  "apkSize": 9027181,
+  "sha256": "5a058dc4c307421ef1d6d1fcc7c7bc787d48683c0dbc737c2159dda5da314abf",
   "releaseNotes": [
-    "Rebranding bisnis.mudah by Finora Apps, ikon & splash baru, serta penyempurnaan stabilitas web & kasir."
+    "Perbaikan ukuran logo bisnis.mudah di desktop & mobile, perataan vertikal header, serta nama toko demo Kedai bisnis.mudah (Demo)."
   ],
   "minimumSupportedVersionCode": 10000,
   "mandatoryUpdate": false,
-  "publishedAt": "2026-12-20T15:47:40.973Z"
+  "publishedAt": "2026-12-20T16:13:26.939Z"
 }
