@@ -1,15 +1,14 @@
 {
   "target": "mobile",
-  "versionName": "1.1.3",
-  "versionCode": 10034,
-  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.1.3/finora-mobile-1.1.3.apk",
-  "apkSize": 10440496,
-  "sha256": "99a63e4555eddf0abdb7a2a15be413d611248d3d800052e2845cd335d734a9ab",
+  "versionName": "1.1.5",
+  "versionCode": 10036,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.1.5/finora-mobile-1.1.5.apk",
+  "apkSize": 9026770,
+  "sha256": "c0d6393aaf4039f04cedf547e721d01cd295c8e841188c931e415ebba460b4b6",
   "releaseNotes": [
-    "Pembaruan FINORA Mobile v1.1.3.",
-    "Perbaikan stabilitas, pembaruan fitur, dan peningkatan performa aplikasi."
+    "Rebranding bisnis.mudah by Finora Apps, ikon & splash baru, serta penyempurnaan stabilitas web & kasir."
   ],
   "minimumSupportedVersionCode": 10000,
   "mandatoryUpdate": false,
-  "publishedAt": "2026-12-02T23:33:14.087Z"
+  "publishedAt": "2026-12-20T15:47:40.973Z"
 }
