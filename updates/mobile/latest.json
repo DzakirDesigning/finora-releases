@@ -1,14 +1,14 @@
 {
   "target": "mobile",
-  "versionName": "1.1.6",
-  "versionCode": 10037,
-  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.1.6/finora-mobile-1.1.6.apk",
-  "apkSize": 9027181,
-  "sha256": "5a058dc4c307421ef1d6d1fcc7c7bc787d48683c0dbc737c2159dda5da314abf",
+  "versionName": "1.1.7",
+  "versionCode": 10038,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.1.7/finora-mobile-1.1.7.apk",
+  "apkSize": 9044687,
+  "sha256": "5b6a01a8a2f11eebdf87c07519eabd974cb1c612888edb5465334b939ed85fcf",
   "releaseNotes": [
-    "Perbaikan ukuran logo bisnis.mudah di desktop & mobile, perataan vertikal header, serta nama toko demo Kedai bisnis.mudah (Demo)."
+    "Perbaikan kritis bug verifikasi lisensi platform Mobile (v1.1.6), pembaruan branding pesan lisensi ke bisnis.mudah, serta perbaikan tampilan toast & overflow layar kecil."
   ],
   "minimumSupportedVersionCode": 10000,
   "mandatoryUpdate": false,
-  "publishedAt": "2026-12-20T16:13:26.939Z"
+  "publishedAt": "2026-12-24T11:58:07.142Z"
 }
