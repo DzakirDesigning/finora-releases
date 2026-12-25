@@ -1,14 +1,14 @@
 {
   "target": "tab",
-  "versionName": "1.1.7",
-  "versionCode": 10036,
-  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/tab-v1.1.7/finora-tab-1.1.7.apk",
-  "apkSize": 9044708,
-  "sha256": "705c9db363b0b1248e1ff0b4bb6226444fc5fdb217c4682d182152efb9735930",
+  "versionName": "1.1.8",
+  "versionCode": 10037,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/tab-v1.1.8/finora-tab-1.1.8.apk",
+  "apkSize": 9044736,
+  "sha256": "206c057f3dd63e8b4706d88b33983573d2c6770986471ec29f99596cf65b8bf9",
   "releaseNotes": [
-    "Perbaikan kritis bug verifikasi lisensi platform Tablet, pembaruan branding ke bisnis.mudah, serta guard target build."
+    "Fix login lisensi Tablet & rebrand pesan RPC bisnis.mudah (v1.1.8)."
   ],
   "minimumSupportedVersionCode": 10000,
   "mandatoryUpdate": false,
-  "publishedAt": "2026-12-24T12:00:47.143Z"
+  "publishedAt": "2026-12-25T10:00:10.689Z"
 }
