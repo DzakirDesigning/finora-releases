@@ -1,14 +1,14 @@
 {
   "target": "mobile",
-  "versionName": "1.1.7",
-  "versionCode": 10038,
-  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.1.7/finora-mobile-1.1.7.apk",
-  "apkSize": 9044687,
-  "sha256": "5b6a01a8a2f11eebdf87c07519eabd974cb1c612888edb5465334b939ed85fcf",
+  "versionName": "1.1.8",
+  "versionCode": 10039,
+  "apkUrl": "https://github.com/DzakirDesigning/finora-releases/releases/download/v1.1.8/finora-mobile-1.1.8.apk",
+  "apkSize": 9044721,
+  "sha256": "884a8c755e65a01eff6a4d5201bd331e7b05a76a8b39592826514ec88e12bd3f",
   "releaseNotes": [
-    "Perbaikan kritis bug verifikasi lisensi platform Mobile (v1.1.6), pembaruan branding pesan lisensi ke bisnis.mudah, serta perbaikan tampilan toast & overflow layar kecil."
+    "Fix login lisensi Mobile & rebrand pesan RPC bisnis.mudah (v1.1.8)."
   ],
   "minimumSupportedVersionCode": 10000,
   "mandatoryUpdate": false,
-  "publishedAt": "2026-12-24T11:58:07.142Z"
+  "publishedAt": "2026-12-25T09:59:09.201Z"
 }
